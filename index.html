@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Renova Espaço de Beleza | Salão de Beleza em Francisco Morato</title>
+  <meta name="description" content="Renova Espaço de Beleza, por Renata Bazilio em Francisco Morato. Mechas personalizadas, alisamentos, tratamentos capilares, cuidados faciais, sobrancelhas e cílios. Agende pelo WhatsApp.">
+  <meta name="theme-color" content="#FAF6F3">
+
+  <!-- Open Graph / Compartilhamento no WhatsApp e Redes Sociais -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Renova Espaço de Beleza · por Renata Bazilio">
+  <meta property="og:description" content="Beleza com leveza, técnica e autenticidade em Francisco Morato. Conheça nossas especialidades e agende sua avaliação pelo WhatsApp.">
+  <meta property="og:image" content="assets/images/renata-hero.jpg">
+
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+
+  <!-- Tipografia Editorial (Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <!-- Dados Estruturados para Google Busca Local (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BeautySalon",
+    "name": "Renova Espaço de Beleza",
+    "alternateName": "Renata Bazilio Espaço de Beleza",
+    "description": "Salão de beleza em Francisco Morato especializado em mechas personalizadas, alisamentos, tratamentos capilares, cuidados faciais, design de sobrancelhas e extensão de cílios.",
+    "image": "assets/images/renata-hero.jpg",
+    "logo": "assets/images/logo-renova.jpg",
+    "telephone": "+55-11-99476-1002",
+    "email": "renatabazilio@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rua Progresso, 120",
+      "addressLocality": "Francisco Morato",
+      "addressRegion": "SP",
+      "addressCountry": "BR"
+    },
+    "openingHours": "Tu-Sa 09:00-19:00",
+    "sameAs": [
+      "https://www.instagram.com/renatabazilio_espacodebeleza/?hl=pt-br"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand-link" aria-label="Renova Espaço de Beleza - Início">
+        <img src="assets/images/logo-renova.jpg" alt="Logo Renova Espaço de Beleza" class="brand-logo">
+      </a>
+
+      <nav aria-label="Navegação principal">
+        <ul class="nav-menu">
+          <li><a href="#servicos" class="nav-link">Especialidades</a></li>
+          <li><a href="#portfolio" class="nav-link">Resultados</a></li>
+          <li><a href="#sobre" class="nav-link">Sobre</a></li>
+          <li><a href="#avaliacoes" class="nav-link">Avaliações</a></li>
+          <li><a href="#localizacao" class="nav-link">Onde estamos</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://www.instagram.com/renatabazilio_espacodebeleza/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="Instagram Renova Espaço de Beleza">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </a>
+        <a href="https://wa.me/5511994761002?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Renova%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+          Agendar horário
+        </a>
+      </div>
+
+      <button type="button" id="menuToggle" class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileDrawer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Menu Mobile -->
+  <div id="drawerBackdrop" class="drawer-backdrop"></div>
+  <aside id="mobileDrawer" class="mobile-drawer" aria-hidden="true" aria-label="Menu mobile">
+    <div class="drawer-header">
+      <img src="assets/images/logo-renova.jpg" alt="Renova" class="brand-logo">
+      <button type="button" id="drawerClose" class="drawer-close" aria-label="Fechar menu">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <ul class="drawer-nav">
+      <li><a href="#servicos">Especialidades</a></li>
+      <li><a href="#portfolio">Resultados</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#avaliacoes">Avaliações</a></li>
+      <li><a href="#localizacao">Onde estamos</a></li>
+    </ul>
+    <div class="drawer-cta">
+      <a href="https://wa.me/5511994761002?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Renova%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+        Agendar no WhatsApp
+      </a>
+      <a href="https://www.instagram.com/renatabazilio_espacodebeleza/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+        Seguir no Instagram
+      </a>
+    </div>
+  </aside>
+
+  <main>
+    <!-- Hero / Vitrine Principal -->
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <span class="eyebrow">Francisco Morato · por Renata Bazilio</span>
+          <h1 class="hero-title">Beleza com <em>leveza</em>, técnica e identidade.</h1>
+          <p class="hero-subtitle">
+            Um espaço acolhedor pensado para realçar o que você tem de mais autêntico — dos fios saudáveis ao olhar marcante, com atendimento personalizado do início ao fim.
+          </p>
+
+          <div class="hero-actions">
+            <a href="https://wa.me/5511994761002?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Renova%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.03 2a9.97 9.97 0 0 0-8.5 15.2L2 22l4.94-1.48A9.97 9.97 0 1 0 12.03 2zm5.82 14.12c-.25.7-1.44 1.34-2 1.41-.53.07-1.2.1-1.94-.13-.45-.14-1.02-.33-1.76-.65-3.09-1.33-5.11-4.44-5.26-4.65-.15-.21-1.26-1.67-1.26-3.19 0-1.52.8-2.27 1.08-2.58.28-.31.62-.39.82-.39h.6c.19 0 .45-.07.7.54.26.62.88 2.15.96 2.31.08.16.13.34.03.55-.1.21-.15.34-.31.52-.15.18-.32.4-.46.54-.15.15-.31.32-.13.63.18.31.81 1.34 1.74 2.17 1.2 1.07 2.21 1.4 2.52 1.56.31.15.49.13.67-.08.18-.21.78-.91.99-1.22.21-.31.41-.26.69-.15.28.1 1.81.85 2.12 1.01.31.15.52.23.6.36.07.13.07.75-.18 1.45z"/>
+              </svg>
+              Agendar pelo WhatsApp
+            </a>
+            <a href="https://www.instagram.com/renatabazilio_espacodebeleza/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+              Ver trabalhos no Instagram
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <span class="hero-meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              Rua Progresso, 120 · Francisco Morato
+            </span>
+            <span class="hero-meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+              Atendimento com hora marcada
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="arch-frame-wrap">
+            <div class="arch-outline" aria-hidden="true"></div>
+            <div class="arch-frame">
+              <img src="assets/images/renata-hero.jpg" alt="Renata Bazilio realizando consultoria de colorimetria no Espaço Renova">
+            </div>
+            <div class="hero-badge">
+              <span class="hero-badge-dot" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3l1.9 5.8L20 10l-5.1 3.7L16.8 20 12 16.4 7.2 20l1.9-6.3L4 10l6.1-1.2L12 3z"></path>
+                </svg>
+              </span>
+              <div>
+                <strong>Consultoria personalizada</strong>
+                <span>Diagnóstico capilar sob medida</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Faixa de Diferenciais -->
+    <section class="pillars-strip" aria-label="Diferenciais do espaço">
+      <div class="container pillars-grid">
+        <div class="pillar-item reveal">
+          <span class="pillar-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 21s-7-4.5-9-9.5C1.5 7.5 4.5 4 8 4c2 0 3.4 1 4 2.2C12.6 5 14 4 16 4c3.5 0 6.5 3.5 5 7.5-2 5-9 9.5-9 9.5z"></path>
+            </svg>
+          </span>
+          <div>
+            <h2 class="pillar-title">Avaliação Individual</h2>
+            <p class="pillar-desc">Cada cabelo é analisado de forma única antes de qualquer procedimento.</p>
+          </div>
+        </div>
+
+        <div class="pillar-item reveal">
+          <span class="pillar-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.8l-6.2 4.5 2.4-7.4L2 9.4h7.6z"></path>
+            </svg>
+          </span>
+          <div>
+            <h2 class="pillar-title">Saúde em Primeiro Lugar</h2>
+            <p class="pillar-desc">Técnicas atualizadas que preservam o brilho, a maciez e a força dos fios.</p>
+          </div>
+        </div>
+
+        <div class="pillar-item reveal">
+          <span class="pillar-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="8" r="4"></circle>
+              <path d="M5 20a7 7 0 0 1 14 0"></path>
+            </svg>
+          </span>
+          <div>
+            <h2 class="pillar-title">Equipe Especializada</h2>
+            <p class="pillar-desc">Ambiente acolhedor, leve e preparado para transformar seu momento de cuidado.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Especialidades (Sem preços, foco em conversão) -->
+    <section id="servicos" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Especialidades</span>
+          <h2 class="section-title">Cuidados pensados para cada detalhe</h2>
+          <p class="section-subtitle">
+            Trabalhamos com diagnóstico prévio para indicar o protocolo ideal para o seu fio e para a sua rotina.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-top">
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3l1.8 4.2L18 9l-4.2 1.8L12 15l-1.8-4.2L6 9l4.2-1.8L12 3z"></path>
+                  <path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15z"></path>
+                </svg>
+              </span>
+              <h3>Mechas Personalizadas &amp; Alisamento</h3>
+              <p>Iluminação sob medida, ruivos vibrantes, morena iluminada e alinhamento perfeito com aspecto natural e saudável.</p>
+            </div>
+            <a href="https://wa.me/5511994761002?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20Mechas%20e%20Alisamento." target="_blank" rel="noopener noreferrer" class="service-link">
+              Consultar pelo WhatsApp
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-top">
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path>
+                  <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path>
+                </svg>
+              </span>
+              <h3>Tratamentos Capilares &amp; Cortes</h3>
+              <p>Protocolos de hidratação profunda, nutrição e reconstrução aliados a cortes que valorizam seu movimento natural.</p>
+            </div>
+            <a href="https://wa.me/5511994761002?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20tratamento%20capilar%20ou%20corte." target="_blank" rel="noopener noreferrer" class="service-link">
+              Agendar avaliação
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-top">
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6z"></path>
+                  <circle cx="12" cy="12" r="2.5"></circle>
+                </svg>
+              </span>
+              <h3>Design de Sobrancelhas &amp; Cílios</h3>
+              <p>Design estratégico que respeita a simetria do seu rosto e extensão de cílios para um olhar expressivo e elegante.</p>
+            </div>
+            <a href="https://wa.me/5511994761002?text=Ol%C3%A1!%20Tenho%20interesse%20em%20Design%20de%20Sobrancelhas%20ou%20Extens%C3%A3o%20de%20C%C3%ADlios." target="_blank" rel="noopener noreferrer" class="service-link">
+              Consultar horários
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-top">
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"></circle>
+                  <path d="M8 14s1.5 2 4 2 4-2 4-2"></path>
+                  <line x1="9" y1="9" x2="9.01" y2="9"></line>
+                  <line x1="15" y1="9" x2="15.01" y2="9"></line>
+                </svg>
+              </span>
+              <h3>Cuidados Faciais &amp; Dia Especial</h3>
+              <p>Rituais de autocuidado para revitalizar a pele e renovar suas energias — ideal para se presentear antes de momentos especiais.</p>
+            </div>
+            <a href="https://wa.me/5511994761002?text=Ol%C3%A1!%20Gostaria%20de%20conhecer%20os%20cuidados%20faciais%20e%20pacotes%20especiais." target="_blank" rel="noopener noreferrer" class="service-link">
+              Falar com o atendimento
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vitrine / Resultados Reais -->
+    <section id="portfolio" class="section section-soft">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Vitrine</span>
+          <h2 class="section-title">Resultados que inspiram confiança</h2>
+          <p class="section-subtitle">
+            Alguns dos estilos criados no nosso espaço. Clique em uma foto para ampliar ou acompanhe as transformações diárias no Instagram.
+          </p>
+        </div>
+
+        <div class="portfolio-grid">
+          <article class="portfolio-card reveal">
+            <button type="button" class="portfolio-trigger" data-title="Ruivo Luminoso" data-desc="Cor intensa com brilho espelhado, acabamento leve e franja estilizada.">
+              <div class="portfolio-img-wrap">
+                <img src="assets/images/trabalho-ruivo.png" alt="Cabelo ruivo acobreado com corte médio e franja" loading="lazy">
+                <span class="portfolio-zoom-pill">Ampliar</span>
+              </div>
+              <div class="portfolio-caption">
+                <span class="portfolio-tag">Coloração</span>
+                <h3>Ruivo Luminoso</h3>
+                <p>Tom vibrante e uniforme com brilho saudável e movimento natural.</p>
+              </div>
+            </button>
+          </article>
+
+          <article class="portfolio-card reveal">
+            <button type="button" class="portfolio-trigger" data-title="Morena Iluminada &amp; Ondas" data-desc="Mechas sutis em tons quentes com finalização ondulada de alta definição.">
+              <div class="portfolio-img-wrap">
+                <img src="assets/images/trabalho-ondulado.png" alt="Cabelo castanho iluminado com ondas suaves" loading="lazy">
+                <span class="portfolio-zoom-pill">Ampliar</span>
+              </div>
+              <div class="portfolio-caption">
+                <span class="portfolio-tag">Iluminação</span>
+                <h3>Ondas &amp; Iluminação</h3>
+                <p>Nuances suaves que realçam o rosto sem perder a naturalidade dos fios.</p>
+              </div>
+            </button>
+          </article>
+
+          <article class="portfolio-card reveal">
+            <button type="button" class="portfolio-trigger" data-title="Corte Curto Moderno" data-desc="Corte em camadas com leveza nas pontas para praticidade no dia a dia.">
+              <div class="portfolio-img-wrap">
+                <img src="assets/images/trabalho-curto.png" alt="Corte curto feminino moderno em camadas" loading="lazy">
+                <span class="portfolio-zoom-pill">Ampliar</span>
+              </div>
+              <div class="portfolio-caption">
+                <span class="portfolio-tag">Corte &amp; Estilo</span>
+                <h3>Corte Curto Moderno</h3>
+                <p>Leveza, praticidade e personalidade em um visual cheio de atitude.</p>
+              </div>
+            </button>
+          </article>
+        </div>
+
+        <div class="instagram-banner reveal">
+          <div class="instagram-banner-text">
+            <h3>Quer ver mais transformações reais?</h3>
+            <p>Postamos diariamente bastidores, antes e depois e dicas de cuidados no @renatabazilio_espacodebeleza.</p>
+          </div>
+          <a href="https://www.instagram.com/renatabazilio_espacodebeleza/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+            Acompanhar no Instagram
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre a Marca & Equipe -->
+    <section id="sobre" class="section">
+      <div class="container about-grid">
+        <div class="about-gallery reveal">
+          <div class="about-photo-card">
+            <img src="assets/images/renata-sobre.png" alt="Renata Bazilio, fundadora do Espaço Renova" loading="lazy">
+            <span class="about-photo-label">Renata Bazilio</span>
+          </div>
+          <div class="about-photo-card">
+            <img src="assets/images/equipe.png" alt="Equipe do Espaço de Beleza Renata Bazilio" loading="lazy">
+            <span class="about-photo-label">Nossa equipe</span>
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <span class="eyebrow">Nossa Essência</span>
+          <h2>Um espaço criado para você se sentir bem na própria pele</h2>
+          <p>
+            Sob a direção de <strong>Renata Bazilio</strong>, o Espaço Renova nasceu com um propósito claro: ir além da estética e oferecer um refúgio de autoestima, escuta e cuidado verdadeiro.
+          </p>
+          <p>
+            Acreditamos que cada mulher carrega uma beleza própria. Por isso, nossa equipe une técnica, atualização constante e atendimento acolhedor para que você saia daqui ainda mais confiante.
+          </p>
+
+          <blockquote class="pull-quote">
+            “O verdadeiro poder da beleza está em abraçar a diversidade, celebrar a autenticidade e fortalecer quem você é.”
+          </blockquote>
+
+          <a href="https://wa.me/5511994761002?text=Ol%C3%A1%20Renata!%20Gostaria%20de%20conhecer%20melhor%20o%20espa%C3%A7o%20e%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            Conversar com a equipe
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Avaliações de Clientes -->
+    <!-- DICA: Substitua pelos textos e nomes reais das avaliações do seu Perfil da Empresa no Google -->
+    <section id="avaliacoes" class="section section-blush">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Experiências</span>
+          <h2 class="section-title">Quem conhece, recomenda</h2>
+          <p class="section-subtitle">
+            O carinho e a confiança de quem passa pelo nosso espaço são o nosso maior cartão de visitas.
+          </p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal">
+            <div>
+              <div class="stars" aria-label="5 de 5 estrelas">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2z"/></svg>
+              </div>
+              <p class="review-text" style="margin-top: 14px;">
+                “Atendimento impecável desde a avaliação até a finalização. Meu cabelo ficou super macio, iluminado e com um aspecto muito natural.”
+              </p>
+            </div>
+            <div class="review-author">
+              <strong>Mariana S.</strong>
+              <span class="review-source">Cliente Renova</span>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div>
+              <div class="stars" aria-label="5 de 5 estrelas">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2z"/></svg>
+              </div>
+              <p class="review-text" style="margin-top: 14px;">
+                “Ambiente super aconchegante e equipe muito atenciosa. É o tipo de lugar em que a gente se sente cuidada de verdade.”
+              </p>
+            </div>
+            <div class="review-author">
+              <strong>Camila R.</strong>
+              <span class="review-source">Cliente Renova</span>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div>
+              <div class="stars" aria-label="5 de 5 estrelas">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2z"/></svg>
+              </div>
+              <p class="review-text" style="margin-top: 14px;">
+                “Fiz corte e tratamento capilar e saí apaixonada pelo resultado. A Renata explica cada passo e indica exatamente o que o fio precisa.”
+              </p>
+            </div>
+            <div class="review-author">
+              <strong>Juliana A.</strong>
+              <span class="review-source">Cliente Renova</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Localização, Horários e Contato Direto -->
+    <section id="localizacao" class="section">
+      <div class="container location-grid">
+        <div class="location-card reveal">
+          <div>
+            <span class="eyebrow">Onde estamos</span>
+            <h2>Venha nos visitar em Francisco Morato</h2>
+            <p class="location-lead">
+              Reserve seu horário pelo WhatsApp ou trace a rota direto no Google Maps.
+            </p>
+
+            <ul class="info-list">
+              <li class="info-item">
+                <span class="info-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </span>
+                <div>
+                  <strong>Endereço</strong>
+                  <span>Rua Progresso, 120 — Francisco Morato, SP</span>
+                </div>
+              </li>
+
+              <li class="info-item">
+                <span class="info-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                  </svg>
+                </span>
+                <div>
+                  <!-- Ajuste o horário caso o salão funcione em outros dias/horários -->
+                  <strong>Horário de atendimento</strong>
+                  <span>Terça a Sábado · 09h às 19h (com hora marcada)</span>
+                </div>
+              </li>
+
+              <li class="info-item">
+                <span class="info-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </span>
+                <div>
+                  <strong>WhatsApp</strong>
+                  <a href="https://wa.me/5511994761002?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Renova." target="_blank" rel="noopener noreferrer">+55 (11) 99476-1002</a>
+                </div>
+              </li>
+
+              <li class="info-item">
+                <span class="info-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                  </svg>
+                </span>
+                <div>
+                  <strong>Instagram</strong>
+                  <a href="https://www.instagram.com/renatabazilio_espacodebeleza/?hl=pt-br" target="_blank" rel="noopener noreferrer">@renatabazilio_espacodebeleza</a>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="location-actions">
+            <a href="https://wa.me/5511994761002?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Agendar pelo WhatsApp
+            </a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Renata+Bazilio+Salao+de+beleza+Rua+Progresso+120+Francisco+Morato" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              Abrir no Google Maps
+            </a>
+          </div>
+        </div>
+
+        <div class="map-card reveal">
+          <iframe
+            class="map-embed"
+            title="Localização do Espaço de Beleza Renova no Google Maps"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d544.7976512630123!2d-46.74420104047487!3d-23.28137049283673!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94cee71ed0e79239%3A0x8ad8b83195b70b9d!2sRenata%20Bazilio%20Sal%C3%A3o%20de%20beleza!5e0!3m2!1spt-BR!2sbr!4v1687285191065!5m2!1spt-BR!2sbr"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/images/logo-renova.jpg" alt="Renova Espaço de Beleza">
+          <p>
+            Espaço de beleza por Renata Bazilio em Francisco Morato. Cuidados personalizados para realçar sua beleza com leveza, técnica e autoestima.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Navegação</h3>
+          <ul class="footer-links">
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#servicos">Especialidades</a></li>
+            <li><a href="#portfolio">Resultados</a></li>
+            <li><a href="#sobre">Sobre nós</a></li>
+            <li><a href="#localizacao">Onde estamos</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Contato</h3>
+          <ul class="footer-links">
+            <li><a href="https://wa.me/5511994761002" target="_blank" rel="noopener noreferrer">WhatsApp: (11) 99476-1002</a></li>
+            <li><a href="https://www.instagram.com/renatabazilio_espacodebeleza/?hl=pt-br" target="_blank" rel="noopener noreferrer">@renatabazilio_espacodebeleza</a></li>
+            <li><a href="mailto:renatabazilio@gmail.com">renatabazilio@gmail.com</a></li>
+            <li><span>Rua Progresso, 120 · Francisco Morato</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© Renova Espaço de Beleza · Renata Bazilio</span>
+        <span>Desenvolvido por Alessandro Tomé</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante WhatsApp -->
+  <a href="https://wa.me/5511994761002?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Renova%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Agendar pelo WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.03 2a9.97 9.97 0 0 0-8.5 15.2L2 22l4.94-1.48A9.97 9.97 0 1 0 12.03 2zm5.82 14.12c-.25.7-1.44 1.34-2 1.41-.53.07-1.2.1-1.94-.13-.45-.14-1.02-.33-1.76-.65-3.09-1.33-5.11-4.44-5.26-4.65-.15-.21-1.26-1.67-1.26-3.19 0-1.52.8-2.27 1.08-2.58.28-.31.62-.39.82-.39h.6c.19 0 .45-.07.7.54.26.62.88 2.15.96 2.31.08.16.13.34.03.55-.1.21-.15.34-.31.52-.15.18-.32.4-.46.54-.15.15-.31.32-.13.63.18.31.81 1.34 1.74 2.17 1.2 1.07 2.21 1.4 2.52 1.56.31.15.49.13.67-.08.18-.21.78-.91.99-1.22.21-.31.41-.26.69-.15.28.1 1.81.85 2.12 1.01.31.15.52.23.6.36.07.13.07.75-.18 1.45z"/>
+    </svg>
+    <span>Agendar</span>
+  </a>
+
+  <!-- Lightbox das fotos do portfólio -->
+  <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="lightbox-dialog">
+      <button type="button" id="lightboxClose" class="lightbox-close" aria-label="Fechar imagem">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <img id="lightboxImg" src="" alt="">
+      <div class="lightbox-caption">
+        <div>
+          <strong id="lightboxTitle"></strong>
+          <span id="lightboxDesc"></span>
+        </div>
+        <a href="https://wa.me/5511994761002?text=Ol%C3%A1!%20Vi%20um%20resultado%20na%20vitrine%20do%20site%20e%20gostaria%20de%20saber%20mais." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+          Quero agendar
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
